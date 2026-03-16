@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #1f2937;
+}
+
+.subtitle {
+    margin-top: 0;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.upload-card, .result-card, .error-box {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0);
+    margin-bottom: 20px;
+}
+
+.upload-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="file"] {
+    display: block;
+    margin-bottom: 16px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.preview-image {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 12px;
+    margin-bottom: 18px;
+}
+
+.prediction-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.error-box {
+    color: #991b1b;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}

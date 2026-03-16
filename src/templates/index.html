@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgroVision-UAV</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>AgroVision-UAV</h1>
+      <p class="subtitle">
+        AI-basee crop image classification for research demonstration
+      </p>
+
+      <form
+        action="/predict-page"
+        method="post"
+        enctype="multipart/form-data"
+        class="upload-card"
+      >
+        <label for="file" class="upload-label">Choose a crop image</label>
+        <input type="file" id="file" name="file" accept="image/*" required />
+        <button type="submit">Analyze Image</button>
+      </form>
+
+      {% if error %}
+      <div class="error-box"><strong>Error:</strong> {{ error }}</div>
+      {% endif %} {% if image_data %}
+      <div class="result-card">
+        <h2>Upload Image</h2>
+        <img
+          src="data:image/jpeg;base64,{{ image_data }}"
+          alt="Uploaded crop image"
+          class="preview-image"
+        />
+
+        <div class="prediction-box">
+          <h3>Prediction Result</h3>
+          <p><strong>Predicted class:</strong> {{ prediction }}</p>
+          <p><strong>Confidence:</strong> {{ confidence }}</p>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </body>
+</html>

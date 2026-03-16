@@ -1,0 +1,8 @@
+dataset/
+models/
+PlantVillage/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+runs/
